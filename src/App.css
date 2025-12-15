@@ -1,0 +1,261 @@
+/* --- Estilos CRUD Modernos Mejorados --- */
+.crud-container {
+  max-width: 900px;
+  margin: 2.5rem auto;
+  background: linear-gradient(135deg, #f8fafc 60%, #e0e7ff 100%);
+  border-radius: 22px;
+  box-shadow: 0 8px 32px rgba(80, 80, 180, 0.13), 0 1.5px 8px rgba(0,0,0,0.07);
+  padding: 2.5rem 2.5rem 2.5rem 2.5rem;
+  transition: box-shadow 0.3s;
+}
+.crud-container:hover {
+  box-shadow: 0 12px 40px rgba(80, 80, 180, 0.18), 0 2px 12px rgba(0,0,0,0.10);
+}
+.crud-title {
+  margin-bottom: 2rem;
+  color: #1a237e;
+  font-size: 2.3rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 8px #e0e7ff;
+}
+.crud-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  margin-bottom: 2.2rem;
+  justify-content: center;
+  align-items: flex-end;
+}
+.crud-input {
+  padding: 0.7rem 1.2rem 0.7rem 2.2rem;
+  border: 1.5px solid #bfc6e0;
+  border-radius: 10px;
+  font-size: 1.08rem;
+  background: #f4f7fe url('data:image/svg+xml;utf8,<svg fill="%23646cff" height="18" viewBox="0 0 24 24" width="18" xmlns="http://www.w3.org/2000/svg"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0016 9.5 6.5 6.5 0 109.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>') no-repeat 0.7rem center;
+  background-size: 1.1rem;
+  transition: border 0.2s, box-shadow 0.2s;
+  box-shadow: 0 1px 4px rgba(100,108,255,0.04);
+}
+.crud-input:focus {
+  border: 1.5px solid #646cff;
+  outline: none;
+  box-shadow: 0 2px 8px #b3bcff44;
+}
+.crud-btn {
+  padding: 0.7rem 1.5rem;
+  border-radius: 10px;
+  border: none;
+  font-size: 1.08rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, transform 0.15s;
+  box-shadow: 0 1px 4px rgba(100,108,255,0.07);
+  letter-spacing: 0.5px;
+}
+.crud-btn.primary {
+  background: linear-gradient(90deg, #646cff 60%, #535bf2 100%);
+  color: #fff;
+  border-bottom: 2.5px solid #3b3f7f;
+}
+.crud-btn.primary:hover {
+  background: linear-gradient(90deg, #535bf2 60%, #646cff 100%);
+  transform: translateY(-2px) scale(1.04);
+}
+.crud-btn.danger {
+  background: linear-gradient(90deg, #ff4d4f 60%, #d9363e 100%);
+  color: #fff;
+  border-bottom: 2.5px solid #a81d24;
+}
+.crud-btn.danger:hover {
+  background: linear-gradient(90deg, #d9363e 60%, #ff4d4f 100%);
+  transform: translateY(-2px) scale(1.04);
+}
+.crud-table-container {
+  overflow-x: auto;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(100,108,255,0.07);
+}
+.crud-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #f9fafb;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+  font-size: 1.04rem;
+  min-width: 700px;
+}
+.crud-table th, .crud-table td {
+  padding: 0.85rem 1.1rem;
+  text-align: center;
+}
+.crud-table th {
+  background: #e6e8f0;
+  color: #1a237e;
+  font-weight: 700;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  box-shadow: 0 2px 4px #e0e7ff44;
+}
+.crud-table tr:nth-child(even) {
+  background: #f1f3f9;
+}
+.crud-table tr {
+  transition: background 0.18s;
+}
+.crud-table tr:hover {
+  background: #e0e7ff;
+}
+@media (max-width: 900px) {
+  .crud-container {
+    padding: 1.2rem 0.5rem;
+  }
+  .crud-table {
+    min-width: 500px;
+    font-size: 0.98rem;
+  }
+  .crud-title {
+    font-size: 1.5rem;
+  }
+}
+@media (max-width: 600px) {
+  .crud-form {
+    flex-direction: column;
+    gap: 0.7rem;
+    align-items: stretch;
+  }
+  .crud-table {
+    min-width: 350px;
+    font-size: 0.93rem;
+  }
+}
+/* --- Fin estilos CRUD Modernos Mejorados --- */
+/* --- Estilos CRUD Modernos --- */
+.crud-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 2rem 2.5rem 2.5rem 2.5rem;
+}
+.crud-title {
+  margin-bottom: 1.5rem;
+  color: #213547;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+.crud-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  justify-content: center;
+}
+.crud-input {
+  padding: 0.5rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #f9fafb;
+  transition: border 0.2s;
+}
+.crud-input:focus {
+  border: 1.5px solid #646cff;
+  outline: none;
+}
+.crud-btn {
+  padding: 0.5rem 1.2rem;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.crud-btn.primary {
+  background: #646cff;
+  color: #fff;
+}
+.crud-btn.primary:hover {
+  background: #535bf2;
+}
+.crud-btn.danger {
+  background: #ff4d4f;
+  color: #fff;
+}
+.crud-btn.danger:hover {
+  background: #d9363e;
+}
+.crud-table-container {
+  overflow-x: auto;
+}
+.crud-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #f9fafb;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+}
+.crud-table th, .crud-table td {
+  padding: 0.75rem 1rem;
+  text-align: center;
+}
+.crud-table th {
+  background: #e6e8f0;
+  color: #213547;
+  font-weight: 600;
+}
+.crud-table tr:nth-child(even) {
+  background: #f1f3f9;
+}
+.crud-table tr:hover {
+  background: #e0e7ff;
+}
+/* --- Fin estilos CRUD Modernos --- */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
